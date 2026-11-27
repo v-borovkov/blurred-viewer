@@ -1,0 +1,4 @@
+# External one-time process-lifetime caches inside GTK4 / Fontconfig / GLib
+leak:libfontconfig.so
+leak:libpangoft2
+leak:libglib-2.0.so

@@ -1,0 +1,304 @@
+@define-color accent_start #FFB857;
+@define-color accent_mid #FF6B00;
+@define-color accent_end #D14000;
+
+window,
+window.maximized,
+window.fullscreen,
+.background,
+window.csd,
+window.solid-csd {
+    background: transparent;
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+}
+
+.viewer-header-bar {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    min-height: 66px;
+    padding: 19px 78px 0 78px;
+}
+
+.viewer-header-bar.is-maximized {
+    padding: 5px 24px 0 24px;
+}
+
+.viewer-title-label {
+    color: #f3f5f8;
+    font-weight: 700;
+    font-size: 13px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75);
+}
+
+.viewer-meta-label {
+    color: rgba(235, 240, 248, 0.78);
+    font-size: 11px;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+}
+
+.viewer-zoom-badge {
+    color: @accent_start;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 0 6px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+}
+
+window.theme-light .viewer-title-label {
+    color: #181c24;
+    text-shadow: none;
+}
+
+window.theme-light .viewer-meta-label {
+    color: rgba(24, 28, 36, 0.72);
+    text-shadow: none;
+}
+
+window.theme-light .viewer-zoom-badge {
+    color: @accent_end;
+    text-shadow: none;
+}
+
+/* --- Neomorphic Header Pills & Nav Buttons --- */
+button.viewer-pill-btn,
+button.viewer-nav-btn {
+    min-height: 30px;
+    min-width: 30px;
+    padding: 0 12px;
+    color: #e6ecf5;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid transparent;
+    border-radius: 11px;
+    background-color: #3a4152;
+    background-image:
+        linear-gradient(to bottom, #4b5469 0%, #343b4b 100%),
+        linear-gradient(145deg, rgba(130, 144, 172, 0.55) 0%, rgba(32, 37, 48, 0.85) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.24),
+        inset 0 -1px 1px rgba(18, 22, 30, 0.55),
+        -2px -2px 4px rgba(255, 255, 255, 0.08),
+        2px 3px 6px rgba(12, 15, 22, 0.52);
+    transition: all 140ms ease;
+}
+
+button.viewer-nav-btn {
+    padding: 0;
+}
+
+window.theme-light button.viewer-pill-btn,
+window.theme-light button.viewer-nav-btn {
+    color: #1e2430;
+    background-color: #eef1f7;
+    background-image:
+        linear-gradient(to bottom, #ffffff 0%, #e4e8f0 100%),
+        linear-gradient(145deg, rgba(160, 172, 194, 0.70) 0%, rgba(110, 122, 146, 0.85) 100%);
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.85),
+        2px 3px 6px rgba(24, 28, 36, 0.14);
+}
+
+button.viewer-pill-btn:hover,
+button.viewer-nav-btn:hover {
+    color: @accent_start;
+    border: 2px solid transparent;
+    border-radius: 11px;
+    background-image:
+        linear-gradient(to bottom, #545f76 0%, #3b4355 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.32),
+        2px 3px 8px alpha(@accent_mid, 0.38),
+        0 0 14px alpha(@accent_mid, 0.48);
+}
+
+window.theme-light button.viewer-pill-btn:hover,
+window.theme-light button.viewer-nav-btn:hover {
+    color: @accent_end;
+    background-image:
+        linear-gradient(to bottom, #ffffff 0%, #edf0f7 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+}
+
+button.viewer-pill-btn:active,
+button.viewer-nav-btn:active {
+    border: 2px solid transparent;
+    border-radius: 11px;
+    background-image:
+        linear-gradient(to bottom, #2c3240 0%, #3d4557 100%),
+        linear-gradient(145deg, @accent_end 0%, @accent_start 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 2px 2px 4px rgba(14, 17, 24, 0.65),
+        inset -1px -1px 2px rgba(255, 255, 255, 0.14);
+}
+
+/* Persistent Accent Rim & Glow for the 1:1 / Fit Toggle Button */
+button.viewer-pill-btn.always-glow {
+    color: @accent_start;
+    font-weight: 700;
+    border: 2px solid transparent;
+    border-radius: 11px;
+    background-image:
+        linear-gradient(to bottom, #484a54 0%, #31343e 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.30),
+        2px 3px 8px alpha(@accent_mid, 0.36),
+        0 0 15px alpha(@accent_mid, 0.50);
+}
+
+window.theme-light button.viewer-pill-btn.always-glow {
+    color: @accent_end;
+    background-image:
+        linear-gradient(to bottom, #ffffff 0%, #eaedf5 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+}
+
+/* Joined Left/Right Navigation Group */
+.joined-btn-group {
+    border: 2px solid transparent;
+    border-radius: 11px;
+    background-color: #3a4152;
+    background-image:
+        linear-gradient(to bottom, #4b5469 0%, #343b4b 100%),
+        linear-gradient(145deg, rgba(130, 144, 172, 0.55) 0%, rgba(32, 37, 48, 0.85) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.24),
+        inset 0 -1px 1px rgba(18, 22, 30, 0.55),
+        -2px -2px 4px rgba(255, 255, 255, 0.08),
+        2px 3px 6px rgba(12, 15, 22, 0.52);
+}
+
+window.theme-light .joined-btn-group {
+    background-color: #eef1f7;
+    background-image:
+        linear-gradient(to bottom, #ffffff 0%, #e4e8f0 100%),
+        linear-gradient(145deg, rgba(160, 172, 194, 0.70) 0%, rgba(110, 122, 146, 0.85) 100%);
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.85),
+        2px 3px 6px rgba(24, 28, 36, 0.14);
+}
+
+.joined-btn-group > button.viewer-nav-btn {
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    background-image: none;
+    box-shadow: none;
+    min-height: 28px;
+    min-width: 30px;
+    padding: 0;
+}
+
+.joined-btn-group > button.viewer-nav-btn:first-child {
+    border-top-left-radius: 9px;
+    border-bottom-left-radius: 9px;
+    border-right: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+window.theme-light .joined-btn-group > button.viewer-nav-btn:first-child {
+    border-right: 1px solid rgba(24, 28, 36, 0.14);
+}
+
+.joined-btn-group > button.viewer-nav-btn:last-child {
+    border-top-right-radius: 9px;
+    border-bottom-right-radius: 9px;
+    margin-left: 0;
+}
+
+.joined-btn-group > button.viewer-nav-btn:hover {
+    border: none;
+    color: @accent_start;
+    background-image: linear-gradient(to bottom, alpha(@accent_mid, 0.22) 0%, alpha(@accent_mid, 0.08) 100%);
+    box-shadow: inset 0 0 10px alpha(@accent_mid, 0.35);
+}
+
+.joined-btn-group > button.viewer-nav-btn:first-child:hover {
+    border-right: 1px solid alpha(@accent_start, 0.55);
+}
+
+.joined-btn-group > button.viewer-nav-btn:active {
+    border: none;
+    background-image: linear-gradient(to bottom, #2c3240 0%, #3d4557 100%);
+    box-shadow: inset 1px 2px 3px rgba(14, 17, 24, 0.65);
+}
+
+/* --- Circular Window Controls --- */
+button.viewer-win-btn,
+button.viewer-win-btn:active {
+    min-height: 30px;
+    min-width: 30px;
+    padding: 0;
+    color: #e6ecf5;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-color: #3a4152;
+    background-image:
+        linear-gradient(145deg, #4e586e 0%, #313847 100%),
+        linear-gradient(145deg, rgba(135, 150, 178, 0.55) 0%, rgba(28, 33, 44, 0.85) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        -2px -2px 4px rgba(255, 255, 255, 0.08),
+        2px 3px 6px rgba(12, 15, 22, 0.55),
+        inset 0 1px 1px rgba(255, 255, 255, 0.24);
+    transition: all 120ms ease;
+}
+
+window.theme-light button.viewer-win-btn,
+window.theme-light button.viewer-win-btn:active {
+    background-color: #eef1f7;
+    background-image:
+        linear-gradient(145deg, #ffffff 0%, #e4e8f0 100%),
+        linear-gradient(145deg, rgba(160, 172, 194, 0.70) 0%, rgba(110, 122, 146, 0.85) 100%);
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.85),
+        2px 3px 6px rgba(24, 28, 36, 0.14);
+}
+
+button.viewer-win-btn:hover {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-image:
+        linear-gradient(145deg, #566178 0%, #3a4254 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.32),
+        2px 3px 8px alpha(@accent_mid, 0.38),
+        0 0 14px alpha(@accent_mid, 0.48);
+}
+
+window.theme-light button.viewer-win-btn:hover {
+    background-image:
+        linear-gradient(145deg, #ffffff 0%, #edf0f7 100%),
+        linear-gradient(145deg, @accent_start 0%, @accent_mid 55%, @accent_end 100%);
+}
+
+button.viewer-win-btn image {
+    -gtk-icon-size: 14px;
+}
+
+/* Minimize (Amber), Maximize (Green), Close (Red) Symbolic Icons */
+.viewer-header-bar > box:last-child > button.viewer-win-btn:first-child image { color: #f0a52a; }
+.viewer-header-bar > box:last-child > button.viewer-win-btn:nth-child(2) image { color: #2ecc71; }
+.viewer-header-bar > box:last-child > button.viewer-win-btn:last-child image { color: #ff5f56; }
