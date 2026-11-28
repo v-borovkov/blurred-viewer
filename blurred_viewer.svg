@@ -1,0 +1,32 @@
+<svg xmlns="http://w3.org" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="mtnBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4338CA" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="mtnFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <clipPath id="squircle">
+      <rect x="8" y="8" width="112" height="112" rx="30" ry="30"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="8" y="8" width="112" height="112" fill="url(#sky)"/>
+    <!-- Soft glowing sun/moon orb -->
+    <circle cx="88" cy="38" r="11" fill="#FEF9C3" fill-opacity="0.92"/>
+    <!-- Distant mountain ridge -->
+    <path d="M4 86 L42 54 L76 80 L102 58 L124 78 L124 124 L4 124 Z" fill="url(#mtnBack)"/>
+    <!-- Foreground mountain ridge -->
+    <path d="M4 96 L32 72 L64 94 L94 68 L124 92 L124 124 L4 124 Z" fill="url(#mtnFront)"/>
+  </g>
+  <!-- Subtle glass rim highlight -->
+  <rect x="8.8" y="8.8" width="110.4" height="110.4" rx="29.2" ry="29.2"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.6"/>
+</svg>
