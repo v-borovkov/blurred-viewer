@@ -2,7 +2,7 @@ Name:           blurred-viewer
 Version:        0.1.0
 Release:        1%{?dist}
 Summary:        Lightweight translucent superellipse image viewer for Wayland
-License:        MIT
+License:        GPL-3.0-or-later
 URL:            https://github.com
 Source0:        %{name}-%{version}.tar.gz
 
