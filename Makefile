@@ -47,6 +47,7 @@ install: $(TARGET)
 	install -Dm755 $(TARGET) $(DESTDIR)$(BINDIR)/$(TARGET)
 	install -Dm644 src/viewer.css $(DESTDIR)$(DATADIR)/viewer.css
 	install -Dm644 blurred_viewer.desktop $(DESTDIR)$(APPDIR)/blurred_viewer.desktop
+	install -Dm644 blurred_viewer.svg $(DESTDIR)$(PREFIX)/share/icons/hicolor/scalable/apps/blurred_viewer.svg
 
 uninstall:
 	rm -f $(DESTDIR)$(BINDIR)/$(TARGET)
