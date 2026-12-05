@@ -27,6 +27,7 @@ and directory playlist navigation.
 %make_install PREFIX=%{_prefix}
 
 %files
+%{_datadir}/icons/hicolor/scalable/apps/blurred_viewer.svg
 %{_bindir}/blurred_viewer
 %{_datadir}/blurred_viewer/
 %{_datadir}/applications/blurred_viewer.desktop
